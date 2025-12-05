@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Contato - Elegância em Seda</title>
+</head>
+<body>
+    <header>
+        <h1>Elegância em Seda</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html">Produtos</a>
+            <a href="carrinho.html">Carrinho <span id="cart-count">0</span></a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Entre em Contato</h2>
+        <section class="contato-info">
+            <p>A melhor forma de nos contatar, ver nossos trabalhos mais recentes e fazer seu pedido é através do nosso Instagram.</p>
+            <p>Clique no botão abaixo para nos seguir e enviar uma mensagem!</p>
+            <a href="https://www.instagram.com/luminus.arte/" class="btn-instagram" target="_blank" rel="noopener noreferrer">
+                Ir para o Instagram
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Elegância em Seda. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Este script atualiza o contador do carrinho no cabeçalho -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cartCountEl = document.getElementById('cart-count');
+            const carrinho = JSON.parse(localStorage.getItem('carrinho')) || [];
+            const totalItens = carrinho.reduce((total, item) => total + item.quantidade, 0);
+            if(cartCountEl) cartCountEl.textContent = totalItens;
+        });
+    </script>
+</body>
+</html>

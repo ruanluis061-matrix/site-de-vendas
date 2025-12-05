@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Meu Carrinho - Elegância em Seda</title>
+</head>
+<body>
+    <header>
+        <h1>Elegância em Seda</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html">Produtos</a>
+            <a href="carrinho.html">Carrinho <span id="cart-count">0</span></a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Meu Carrinho</h2>
+        <section id="itens-carrinho">
+            <!-- Itens do carrinho serão inseridos aqui pelo carrinho.js -->
+        </section>
+        <section id="resumo-carrinho">
+            <h3>Total: <span id="total-carrinho">R$ 0,00</span></h3>
+            <button class="btn-finalizar">Finalizar Compra</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Elegância em Seda. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="carrinho.js"></script>
+</body>
+</html>
